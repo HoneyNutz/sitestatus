@@ -2,6 +2,8 @@
 
 A modern Streamlit dashboard for monitoring endpoint health with real-time status indicators and automatic refresh.
 
+![Dashboard Screenshot](.github/assets/dashboard-screenshot.png)
+
 ## Features
 
 - ✅ **Async Health Checks**: Non-blocking health monitoring with 15-minute caching
