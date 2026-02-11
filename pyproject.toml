@@ -1,0 +1,11 @@
+[project]
+name = "sitestatus"
+version = "0.1.0"
+description = "Streamlit dashboard for monitoring endpoint health"
+requires-python = ">=3.9"
+dependencies = [
+    "streamlit>=1.31.0",
+    "streamlit-autorefresh>=1.0.1",
+    "aiohttp>=3.9.3",
+    "requests>=2.31.0",
+]
